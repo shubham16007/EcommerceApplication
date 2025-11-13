@@ -133,23 +133,23 @@ Response (200 OK):
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-#Scheduling
+# Scheduling
 
 - A scheduled job runs every 5 minutes to automatically move orders from PENDING → PROCESSING, ensuring timely order processing.
 
-#Logging
+# Logging
 
 - All major actions (order creation, status updates, cancellations) are logged using SLF4J.
 
 - Debug-level logs help track item linking and background scheduler activity.
 
-#Testing
+# Testing
 
 - Unit Tests: Using JUnit 5 and Mockito, covering service and controller layers.
 
 - Integration Tests: Using Spring Boot Test and MockMvc for endpoint verification.
 
-#Getting Started
+# Getting Started
 
 - Clone the repository:
 
